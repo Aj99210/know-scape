@@ -1,0 +1,33 @@
+{
+  "name": "knowscape-backend",
+  "version": "3.0.0",
+  "description": "KNOWSCAPE API: offline figure-to-lab analysis, physics/chemistry engines, adaptive mastery tracking and real-time Class Pulse analytics.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage",
+    "lint": "eslint src scripts tests",
+    "preflight": "node scripts/preflight.js",
+    "demo": "node scripts/demo-bot.js",
+    "loadtest": "node scripts/loadtest.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "compression": "^1.8.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5"
+  }
+}

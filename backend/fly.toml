@@ -1,0 +1,27 @@
+# fly launch --no-deploy   (then: fly secrets set JWT_SECRET=... TEACHER_PASSWORD=... CORS_ORIGINS=https://your-frontend)
+app = "knowscape-api"
+primary_region = "bom"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  NODE_ENV = "production"
+  PORT = "4000"
+  TRUST_PROXY = "1"
+  DB_FILE = "/data/db.json"
+
+[[mounts]]
+  source = "knowscape_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 4000
+  force_https = true
+  auto_stop_machines = "off"
+  min_machines_running = 1
+  [[http_service.checks]]
+    method = "GET"
+    path = "/api/ready"
+    interval = "15s"
+    timeout = "3s"

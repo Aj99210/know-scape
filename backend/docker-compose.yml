@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports: ["4000:4000"]
+    environment:
+      NODE_ENV: production
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET (min 32 chars)}
+      TEACHER_PASSWORD: ${TEACHER_PASSWORD:?set TEACHER_PASSWORD}
+      CORS_ORIGINS: ${CORS_ORIGINS:-}
+    volumes: ["knowscape-data:/app/data"]
+    restart: unless-stopped
+volumes:
+  knowscape-data:
