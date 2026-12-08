@@ -1,0 +1,27 @@
+# dependencies and build output
+node_modules/
+coverage/
+dist/
+build/
+
+# secrets and local config - NEVER commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# runtime data
+backend/data/
+*.log
+
+# heavy / non-code files (the repo must stay under 10 MB: link videos and slides in the README instead)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.pptx
+*.ppt
+*.zip
+*.rar
+*.psd

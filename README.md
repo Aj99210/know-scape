@@ -10,7 +10,7 @@
 
 [![Enter KNOWSCAPE](https://img.shields.io/badge/🚀_ENTER_KNOWSCAPE-know--scape.vercel.app-ff4b1f?style=for-the-badge)](https://know-scape.vercel.app)
 ![Vertical](https://img.shields.io/badge/Vertical-Campus-7a1608?style=for-the-badge)
-![Tests](https://img.shields.io/badge/Engine_Tests-69_passing-16a34a?style=for-the-badge)
+![Tests](https://img.shields.io/badge/Tests-84_passing-16a34a?style=for-the-badge)
 
 **👉 [Step through the arch](https://know-scape.vercel.app) 👈**
 
@@ -78,7 +78,7 @@ flowchart LR
 
 ## 🛡️ Built like it matters
 
-- 🧪 **69 passing tests**, about **99% line coverage** of the engine, including fuzz and property-based tests.
+- 🧪 **84 passing tests**, with about **99% line coverage** of the engine, including fuzz and property-based tests.
 - 🔐 **scrypt** password hashing, JWT auth, login lockout, rate limiting and strict input validation.
 - 🕶️ **Privacy first:** students join with a first name only.
 - 👩‍🏫 **Teacher in command:** analysis shows its confidence, and a human approves.
